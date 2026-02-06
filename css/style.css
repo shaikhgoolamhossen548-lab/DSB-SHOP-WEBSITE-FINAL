@@ -1,0 +1,57 @@
+.container-cal {
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding: 20px;
+}
+.calculator-box{
+    background:#d6d8db ;
+    padding: 20px;
+    border-radius: 10px;
+    margin-right: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.calculator-title{
+    color: #f3eeee;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.calculator-box form input{
+    border: 0;
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    box-shadow: -8px -8px 15px rgba(255,255,255,0.1),5px 5px 15px rgba(0,0,0,0.2);
+    background:transparent;
+    font-size: 20px;
+    color: #3ca512;
+    cursor: pointer;
+    margin:10px ;
+}
+form .display{
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px 0;
+}
+form .display input{
+    text-align: right;
+    flex: 1;;
+    font-size: 45px;
+    box-shadow:none;
+}
+form input.equal{
+    width: 145px;
+}
+ form input.operator {
+    color: #ff3333
+ }
+ .calculator-title{
+    text-align: center;
+    margin-bottom:10px ;
+    font-weight: 600;   
+ }

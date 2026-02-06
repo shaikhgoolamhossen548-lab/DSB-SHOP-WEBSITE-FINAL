@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="DSB SHOP - Your one-stop destination for all your favorite snacks, biscuits, cakes, and soft drinks.">
+    <title>DSB SHOP</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="images/logo.jpeg" alt=" DSB SHOP LOGO" width="40" height="40" class="rounded-circle me-2"> DSB
+                SHOP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="product.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html"> Cart </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html"> Login/sign in </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</head>
+
+<body>
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Shop by Category</h2>
+        <div class="row g-4 my-2 justify-content-center">
+            <div class="col-6 col-md-4 clo-lg-2">
+                <a href="#Snacks" class="text-decoration-none">
+                    <div class="card text-center border-0 shadow-sm bg-success text-white">
+                        <div class="card-body py-4">
+                            <i class="bi-bi shop fs-2 mb-2"> </i>
+                            <p class="mb-0 fw-semibold">Snacks</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 clo-lg-2">
+                <a href="#Biscuit" class="text-decoration-none">
+                    <div class="card text-center border-0 shadow-sm bg-success text-white">
+                        <div class="card-body py-4">
+                            <i class="bi-bi shop fs-2 mb-2"> </i>
+                            <p class="mb-0 fw-semibold">Biscuit</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 clo-lg-2">
+                <a href="#Cake" class="text-decoration-none">
+                    <div class="card text-center border-0 shadow-sm bg-success text-white">
+                        <div class="card-body py-4">
+                            <i class="bi-bi shop fs-2 mb-2"> </i>
+                            <p class="mb-0 fw-semibold">Cake</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 clo-lg-2">
+                <a href="#soft-drink" class="text-decoration-none">
+                    <div class="card text-center border-0 shadow-sm bg-success text-white">
+                        <div class="card-body py-4">
+                            <i class="bi-bi shop fs-2 mb-2"> </i>
+                            <p class="mb-0 fw-semibold">Soft Drink</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 clo-lg-2">
+                <a href="#energy-drink" class="text-decoration-none">
+                    <div class="card text-center border-0 shadow-sm bg-success text-white">
+                        <div class="card-body py-4">
+                            <i class="bi-bi shop fs-2 mb-2"> </i>
+                            <p class="mb-0 fw-semibold">Energy Drink</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6 col-md-4 clo-lg-2">
+                <a href="#Ice-Cream" class="text-decoration-none">
+                    <div class="card text-center border-0 shadow-sm bg-success text-white">
+                        <div class="card-body py-4">
+                            <i class="bi-bi shop fs-2 mb-2"> </i>
+                            <p class="mb-0 fw-semibold">Ice Cream</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="modal fade" id="productDetailModal" tabindex="-1" aria-labelledby="productDetailModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="productDetailModalLabel">Detail Product</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    </div>
+                    <div class="modal-body">
+                    </div>
+                    <div class="modal-footer">
+                        <a href="#" class="btn btn-success">Buy Now</a>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section id="Snacks" class="container my-4">
+            <div class="container py-2 my-3" id="products">
+                <h1 class="text-center mb-3">Our Products</h1>
+                <h2 class="text-right mb-4">Snacks</h2>
+
+                <div class="row g-4 my-2">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100">
+                            <img src="images/snack1.jpeg" class="card-img-top detail-btn" alt="Product-1"
+                                data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                                data-product='{"title": "Peanut Snacks", "description": "Delicious and crunchy peanut snacks for all ages."}'>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Peanut Snacks</h5>
+                                <p class="card-text">Delicious and crunchy peanut snacks for all ages.</p>
+                                <p class="fw-bold text-primary">Rs 3.00 Each</p>
+                            </div>
+
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                                <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100">
+                            <img src="images/snack2.png" class="card-img-top detail-btn" alt="Product-2"
+                                data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                                data-product='{"title": "Doritos", "description": "Made from corn, they are known for their triangular shape, crunchy texture, and bold flavors like Nacho Cheese and Cool Ranch"}'>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Doritos</h5>
+                                <p class="card-text">Nacho Cheese (1972), Cool Ranch, Spicy Sweet Chili, and Salsa
+                                    Verde..</p>
+                                <p class="fw-bold text-primary">Rs 25.00</p>
+                            </div>
+
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                                <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100">
+                            <img src="images/snack3.webp" class="card-img-top detail-btn" alt="Product-3"
+                                data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                                data-product='{"title": "Twisties", "description": "Twisties are crunchy corn snacks with a bold cheese flavour and a light, crispy texture. Their unique twisted shape and savoury taste make them a favourite snack for any time of the day."}'>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Twisties</h5>
+                                <p class="card-text">crunchy corn snacks with a bold cheese flavour and a light, crispy
+                                    texture.</p>
+                                <p class="fw-bold text-primary">Rs 20.00</p>
+                            </div>
+
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                                <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100">
+                            <img src="images/snack4.jpeg" class="card-img-top detail-btn" alt="Product-4"
+                                data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                                data-product='{"title": "Cheese Ball", "description": "A delicious cheese ball snack with a rich, creamy texture and a tangy flavor."}'>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Cheese Ball</h5>
+                                <p class="card-text">A delicious cheese ball snack with a rich, creamy texture and a
+                                    tangy flavor.</p>
+                                <p class="fw-bold text-primary">Rs 15.00</p>
+                            </div>
+
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                                <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 my-2">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100">
+                            <img src="images/snack5.jpeg" class="card-img-top detail-btn" alt="Product-1"
+                                data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                                data-product='{"title": "Super Rings", "description": "A crispy and flavorful ring-shaped snack with a satisfying crunch."}'>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Super Rings</h5>
+                                <p class="card-text">A crispy and flavorful ring-shaped snack with a satisfying crunch.
+                                </p>
+                                <p class="fw-bold text-primary">Rs 15.00</p>
+                            </div>
+
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                                <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100">
+                            <img src="images/snack6.jpeg" class="card-img-top detail-btn" alt="Product-2"
+                                data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                                data-product='{"title": "Chicken Tasties", "description": "A savory and satisfying snack with a crispy exterior and tender interior."}'>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Chicken Tasties</h5>
+                                <p class="card-text">A savory and satisfying snack with a crispy exterior and tender
+                                    interior.</p>
+                                <p class="fw-bold text-primary">Rs 15.00</p>
+                            </div>
+
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                                <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100">
+                            <img src="images/snack7.jpeg" class="card-img-top detail-btn" alt="Product-3"
+                                data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                                data-product='{"title": "Jack N Jill", "description": "A sweet and satisfying snack with a crispy exterior and soft interior."}'>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Jack N Jill</h5>
+                                <p class="card-text">A sweet and satisfying snack with a crispy exterior and soft
+                                    interior.</p>
+                                <p class="fw-bold text-primary">Rs 18.00</p>
+                            </div>
+
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                                <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100">
+                            <img src="images/snack8.webp" class="card-img-top detail-btn" alt="Product-4"
+                                data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                                data-product='{"title": "Lays", "description": "A crispy and flavorful snack with a satisfying crunch."}'>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Lays</h5>
+                                <p class="card-text">A crispy and flavorful snack with a satisfying crunch.</p>
+                                <p class="fw-bold text-primary">Rs 35.00</p>
+                            </div>
+
+                            <div class="card-footer d-flex justify-content-between bg-light">
+                                <button class="btn btn-primary btn-sm">Add to Cart</button>
+                                <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section id="Biscuit" class="container my-5">
+            <h2 class="section-title">Biscuit</h2>
+
+            <div class="row g-4 my-2">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <img src="images/bis1.webp" class="card-img-top detail-btn" alt="Product-5"
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                            data-product='{"title": "Sando", "description": "A sweet and satisfying snack with a crispy exterior and soft interior."}'>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Sando</h5>
+                            <p class="card-text">A sweet and satisfying snack with a crispy exterior and soft interior.
+                            </p>
+                            <p class="fw-bold text-primary">Rs 11.00</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between bg-light">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <img src="images/bis2.jpg" class="card-img-top detail-btn" alt="Product-6"
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                            data-product='{"title": "LuLu", "description": "A delicious and satisfying snack with a crispy texture and rich flavor."}'>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">LuLu</h5>
+                            <p class="card-text">A delicious and satisfying snack with a crispy texture and rich flavor.
+                            </p>
+                            <p class="fw-bold text-primary">Rs 40.00</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between bg-light">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <img src="images/bis3.jpg" class="card-img-top detail-btn" alt="Product-7"
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                            data-product='{"title": "Bakers Choice Assorted", "description": "A delightful assortment of premium baked goods with a variety of flavors and textures."}'>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Bakers Choice Assorted</h5>
+                            <p class="card-text">A delightful assortment of premium baked goods with a variety of
+                                flavors and textures.</p>
+                            <p class="fw-bold text-primary">Rs 75.00</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between bg-light">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <img src="images/bis4.jpg" class="card-img-top detail-btn" alt="Product-8"
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                            data-product='{"title": "Prince Chocolate", "description": "A rich and creamy chocolate treat with a smooth texture and indulgent flavor."}'>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Prince Chocolate</h5>
+                            <p class="card-text">A rich and creamy chocolate treat with a smooth texture and indulgent
+                                flavor.</p>
+                            <p class="fw-bold text-primary">Rs 40.00</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between bg-light">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 my-2">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <img src="images/bis5.jpeg" class="card-img-top detail-btn" alt="Product-5"
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                            data-product='{"title": "Nutella Biscuit", "description": "A delicious biscuit infused with rich Nutella flavor."}'>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Nutella Biscuit</h5>
+                            <p class="card-text">A delicious biscuit infused with rich Nutella flavor.</p>
+                            <p class="fw-bold text-primary">Rs 50.00</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between bg-light">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <img src="images/bis6.jpg" class="card-img-top detail-btn" alt="Product-6"
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                            data-product='{"title": "Cream Crackers", "description": "A crispy and flavorful cracker with a perfect balance of salt and spices."}'>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Cream Crackers</h5>
+                            <p class="card-text">A crispy and flavorful cracker with a perfect balance of salt and
+                                spices.</p>
+                            <p class="fw-bold text-primary">Rs 25.00</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between bg-light">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <img src="images/bis7.jpg" class="card-img-top detail-btn" alt="Product-7"
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                            data-product='{"title": "Shapes", "description": "A fun and colorful snack with a unique shape and satisfying crunch."}'>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Shapes</h5>
+                            <p class="card-text">A fun and colorful snack with a unique shape and satisfying crunch.</p>
+                            <p class="fw-bold text-primary">Rs 30.00</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between bg-light">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100">
+                        <img src="images/bis8.jpg" class="card-img-top detail-btn" alt="Product-8"
+                            data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                            data-product='{"title": "Potata", "description": "A crispy and satisfying snack with a rich, buttery flavor."}'>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Potata</h5>
+                            <p class="card-text">A crispy and satisfying snack with a rich, buttery flavor.</p>
+                            <p class="fw-bold text-primary">Rs 20.00</p>
+                        </div>
+
+                        <div class="card-footer d-flex justify-content-between bg-light">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                            <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    </section>
+    <section id="Cake" class="container my-5">
+        <h2 class="text-right mb-4">Cake</h2>
+
+        <div class="row g-4 my-2">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/snowball.webp" class="card-img-top detail-btn" alt="Product-5"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                        data-product='{"title": "Today Snowball Red", "description": "A delicious and refreshing red snowball snack with a sweet taste."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Today Snowball Red</h5>
+                        <p class="card-text">A delicious and refreshing red snowball snack with a sweet taste.</p>
+                        <p class="fw-bold text-primary">Rs 16.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sonwball2.jpg" class="card-img-top detail-btn" alt="Product-6"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                        data-product='{"title": "Today Snowball Blue", "description": "A delicious and refreshing blue snowball snack with a sweet taste."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Today Snowball Blue</h5>
+                        <p class="card-text">A delicious and refreshing blue snowball snack with a sweet taste.</p>
+                        <p class="fw-bold text-primary">Rs 16.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/snowball3.jpg" class="card-img-top detail-btn" alt="Product-7"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                        data-product='{"title": "Today Snowball Green", "description": "A delicious and refreshing green snowball snack with a sweet taste."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Today Snowball Green</h5>
+                        <p class="card-text">A delicious and refreshing green snowball snack with a sweet taste.</p>
+                        <p class="fw-bold text-primary">Rs 16.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sonwball4.jpg" class="card-img-top detail-btn" alt="Product-8"
+                        data-bs-toggle="modal" data-bs-target="#productDetailModal"
+                        data-product='{"title": "Today Snowball Coffee", "description": "A delicious and refreshing coffee snowball snack with a sweet taste."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Today Snowball Coffee</h5>
+                        <p class="card-text">A delicious and refreshing coffee snowball snack with a sweet taste.</p>
+                        <p class="fw-bold text-primary">Rs 16.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 my-2">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/cake5.jpg" class="card-img-top detail-btn" alt="Product-5" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Pop Kek Double", "description": "A delicious and refreshing double pop kek snack with a sweet taste."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Pop Kek Double</h5>
+                        <p class="card-text">A delicious and refreshing double pop kek snack with a sweet taste.</p>
+                        <p class="fw-bold text-primary">Rs 65.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/cake6.png" class="card-img-top detail-btn" alt="Product-6" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Twinkies CupCake", "description": "A delicious and refreshing twinkies cupcake snack with a sweet taste."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Twinkies CupCake</h5>
+                        <p class="card-text">A delicious and refreshing twinkies cupcake snack with a sweet taste.</p>
+                        <p class="fw-bold text-primary">Rs 16.00 Each</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/cake7.jpg" class="card-img-top detail-btn" alt="Product-7" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Keks Marbis", "description": "A delicious and refreshing keks snack with a sweet taste."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Keks Marbis</h5>
+                        <p class="card-text">A delicious and refreshing keks snack with a sweet taste.</p>
+                        <p class="fw-bold text-primary">Rs 16.00 Each</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/cake8.webp" class="card-img-top detail-btn" alt="Product-8" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Keks Chocolate", "description": "A delicious and refreshing keks chocolate snack with a sweet taste."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Keks Chocolate</h5>
+                        <p class="card-text">A delicious and refreshing keks chocolate snack with a sweet taste.</p>
+                        <p class="fw-bold text-primary">Rs 16.00 Each</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </section>
+    <section id="soft-drink" class="container my-5">
+        <h2 class="text-right mb-4">Soft Drink</h2>
+
+        <div class="row g-4 my-2">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sd1.jpg" class="card-img-top detail-btn" alt="Product-5" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Pepsi Bottle 2L", "description": "A refreshing 2L bottle of Pepsi."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Pepsi Bottle 2L</h5>
+                        <p class="card-text">A refreshing 2L bottle of Pepsi.</p>
+                        <p class="fw-bold text-primary">Rs 105 Normal , Rs 110 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sd2.jpg" class="card-img-top detail-btn" alt="Product-6" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Pepsi Bottel 0.5", "description": "A refreshing 0.5L bottle of Pepsi."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Pepsi Bottel 0.5</h5>
+                        <p class="card-text">A refreshing 0.5L bottle of Pepsi.</p>
+                        <p class="fw-bold text-primary">Rs 50 Normal , Rs 55 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sd3.jpg" class="card-img-top detail-btn" alt="Product-7" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Sparky 2.25L", "description": "A refreshing 2.25L bottle of Sparky."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Sparky 2.25L</h5>
+                        <p class="card-text">A refreshing 2.25L bottle of Sparky.</p>
+                        <p class="fw-bold text-primary">Rs 100 Normal , Rs 105 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sd4.jpg" class="card-img-top detail-btn" alt="Product-8" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Sparky 0.5L", "description": "A refreshing 0.5L bottle of Sparky."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Sparky 0.5L </h5>
+                        <p class="card-text">A refreshing 0.5L bottle of Sparky.</p>
+                        <p class="fw-bold text-primary">Rs 45 Normal , Rs 50 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 my-2">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sd5.jpg" class="card-img-top detail-btn" alt="Product-5" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Coca-Cola 2L", "description": "A refreshing 2L bottle of Coca-Cola."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Coca-Cola 2L</h5>
+                        <p class="card-text">A refreshing 2L bottle of Coca-Cola.</p>
+                        <p class="fw-bold text-primary">Rs 105 Normal , Rs 110 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sd6.jpg" class="card-img-top detail-btn" alt="Product-6" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Orangina 1.5L", "description": "A refreshing 1.5L bottle of Orangina."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Orangina 1.5L</h5>
+                        <p class="card-text">A refreshing 1.5L bottle of Orangina.</p>
+                        <p class="fw-bold text-primary">Rs 95 Normal , Rs 100 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sd7.jpg" class="card-img-top detail-btn" alt="Product-7" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Fanta Orango 2L", "description": "A refreshing 2L bottle of Fanta Orango."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Fanta Orango 2L</h5>
+                        <p class="card-text">A refreshing 2L bottle of Fanta Orango.</p>
+                        <p class="fw-bold text-primary">Rs 105 Normal , Rs 110 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/sd8.jpg" class="card-img-top detail-btn" alt="Product-8" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Sprite 2L", "description": "A refreshing 2L bottle of Sprite."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Sprite 2L </h5>
+                        <p class="card-text">A refreshing 2L bottle of Sprite.</p>
+                        <p class="fw-bold text-primary">Rs 105 Normal , Rs 110 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section id="energy-drink" class="container my-5">
+        <h2 class="text-right mb-4">Energy Drink</h2>
+
+        <div class="row g-4 my-2">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ed1.jpeg" class="card-img-top detail-btn" alt="Product-5" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Monster Original 500Ml", "description": "A refreshing 500ml bottle of Monster Original."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Monster Original 500Ml</h5>
+                        <p class="card-text">A refreshing 500ml bottle of Monster Original.</p>
+                        <p class="fw-bold text-primary">Rs 75 Normal , Rs 80 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ed2.jpeg" class="card-img-top detail-btn" alt="Product-6" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Monster The Doctor 500ML", "description": "A refreshing 500ml bottle of Monster The Doctor."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Monster The Doctor 500ML</h5>
+                        <p class="card-text">A refreshing 500ml bottle of Monster The Doctor.</p>
+                        <p class="fw-bold text-primary">Rs 75 Normal , Rs 80 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ed3.jpeg" class="card-img-top detail-btn" alt="Product-7" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Monster Ultra 500ML", "description": "A refreshing 500ml bottle of Monster Ultra."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Monster Ultra 500ML</h5>
+                        <p class="card-text">A refreshing 500ml bottle of Monster Ultra.</p>
+                        <p class="fw-bold text-primary">Rs 75 Normal , Rs 80 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ed4.jpeg" class="card-img-top detail-btn" alt="Product-8" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Monster Pipeline Punch 500ML", "description": "A refreshing 500ml bottle of Monster Pipeline Punch."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Monster Pipeline Punch 500ML</h5>
+                        <p class="card-text">A refreshing 500ml bottle of Monster Pipeline Punch.</p>
+                        <p class="fw-bold text-primary">Rs 75 Normal , Rs 80 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 my-2">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ed5.jpg" class="card-img-top detail-btn" alt="Product-5" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Lucozade 330ML", "description": "A refreshing 330ml bottle of Lucozade."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Lucozade 330ML</h5>
+                        <p class="card-text">A refreshing 330ml bottle of Lucozade.</p>
+                        <p class="fw-bold text-primary">Rs 75 Normal , Rs 80 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ed6.jpeg" class="card-img-top detail-btn" alt="Product-6" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Black Fury 250ML", "description": "A refreshing 250ml bottle of Black Fury."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Black Fury 250ML</h5>
+                        <p class="card-text">A refreshing 250ml bottle of Black Fury.</p>
+                        <p class="fw-bold text-primary">Rs 50 Normal , Rs 55 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ed7.jpeg" class="card-img-top detail-btn" alt="Product-7" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Red-Bull 250ML", "description": "A refreshing 250ml bottle of Red-Bull."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Red-Bull 250ML</h5>
+                        <p class="card-text">A refreshing 250ml bottle of Red-Bull.</p>
+                        <p class="fw-bold text-primary">Rs 50 Normal , Rs 55 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ed8.jpeg" class="card-img-top detail-btn" alt="Product-8" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Dragon 500ML", "description": "A refreshing 500ml bottle of Dragon."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Dragon 500ML</h5>
+                        <p class="card-text">A refreshing 500ml bottle of Dragon.</p>
+                        <p class="fw-bold text-primary">Rs 75 Normal , Rs 80 Cold</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section id="Ice-Cream" class="container my-5">
+        <h2 class="text-right mb-4">Ice Cream</h2>
+
+        <div class="row g-4 my-2">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ic1.jpeg" class="card-img-top detail-btn" alt="Product-5" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Mango Ice-Cream", "description": "A delicious mango-flavored ice cream."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Mango Ice-Cream</h5>
+                        <p class="card-text">A delicious mango-flavored ice cream.</p>
+                        <p class="fw-bold text-primary">Rs 120</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ic2.jpeg" class="card-img-top detail-btn" alt="Product-6" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Arun BallS Ice-Cream", "description": "A delicious Arun BallS-flavored ice cream."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Arun BallS Ice-Cream</h5>
+                        <p class="card-text">A delicious Arun BallS-flavored ice cream.</p>
+                        <p class="fw-bold text-primary">Rs 120</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ic3.jpeg" class="card-img-top detail-btn" alt="Product-7" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Arun Dount", "description": "A delicious Arun Dount."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Arun Dount </h5>
+                        <p class="card-text">A delicious Arun Dount.</p>
+                        <p class="fw-bold text-primary">Rs 75</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ic4.jpeg" class="card-img-top detail-btn" alt="Product-8" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Kulfi-Dream Dream-Cone Chocolate", "description": "A delicious Arun Ice-Cream Shake."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Arun Ice-Cream Shake</h5>
+                        <p class="card-text">A delicious Arun Ice-Cream Shake.</p>
+                        <p class="fw-bold text-primary">Rs 35.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 my-2">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ic5.jpeg" class="card-img-top detail-btn" alt="Product-5" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Kulfi-Dream Dream-Cone chocolate", "description": "A delicious Kulfi-Dream Dream-Cone chocolate ice cream."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kulfi-Dream Dream-Cone Chocolate</h5>
+                        <p class="card-text">A delicious Kulfi-Dream Dream-Cone chocolate ice cream.</p>
+                        <p class="fw-bold text-primary">Rs 35.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ic6.jpeg" class="card-img-top detail-btn" alt="Product-6" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Kulfi-Dream Dream-Cone Vanilla", "description": "A delicious Kulfi-Dream Dream-Cone Vanilla ice cream."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kulfi-Dream Dream-Cone Vanilla</h5>
+                        <p class="card-text">A delicious Kulfi-Dream Dream-Cone Vanilla ice cream.</p>
+                        <p class="fw-bold text-primary">Rs 40.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ic7.jpeg" class="card-img-top detail-btn" alt="Product-7" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Kulfi-Dream Mawa-Kulfi", "description": "A delicious Kulfi-Dream Mawa-Kulfi ice cream."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kulfi-Dream Mawa-Kulfi </h5>
+                        <p class="card-text">A delicious Kulfi-Dream Mawa-Kulfi ice cream.</p>
+                        <p class="fw-bold text-primary">Rs 45.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100">
+                    <img src="images/ic8.jpeg   " class="card-img-top detail-btn" alt="Product-8" data-bs-toggle="modal"
+                        data-bs-target="#productDetailModal"
+                        data-product='{"title": "Kulfi-Dream Barfi-Malai", "description": "A delicious Kulfi-Dream Barfi-Malai ice cream."}'>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Kulfi-Dream Barfi-Malai </h5>
+                        <p class="card-text">A delicious Kulfi-Dream Barfi-Malai ice cream.</p>
+                        <p class="fw-bold text-primary">Rs 50.00</p>
+                    </div>
+
+                    <div class="card-footer d-flex justify-content-between bg-light">
+                        <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="bg-success text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <img src="images/logo.jpeg" alt=" DSB SHOP LOGO" width="40" height="40"
+                            class="rounded-circle me-2">
+                        DSB
+                        SHOP
+                    </h5>
+                    <p class="text-white-50">
+                        Your one-stop destination for all your shopping needs. Explore our wide range of
+                        products and
+                        enjoy
+                        seamless shopping experience with us.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li><a href="product.html" class="text-white-50 text-decoration-none">Products</a></li>
+                        <li><a href="about.html" class="text-white-50 text-decoration-none">About Us</a></li>
+                        <li><a href="cart.html" class="text-white-50 text-decoration-none">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="https://getbootstrap.com/docs" class="text-white-50 text-decoration-none"
+                                target="_blank">Documentation</a></li>
+                        <li><a href="https://icons.getbootstrap.com" class="text-white-50 text-decoration-none"
+                                target="_blank">Icons</a></li>
+                        <li><a href="https://themes.getbootstrap.com" class="text-white-50 text-decoration-none"
+                                target="_blank">Themes</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h6 class="fw-bold mb-3">Follow Us</h6>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="text-white-50"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-white-50">
+                        COPYRIGHT &copy; 2024 DSB SHOP. ALL RIGHTS RESERVED.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0 text-white-50">
+                        Built with <i class="bi bi-heart-fill text-danger"></i> by DSB SHOP
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>

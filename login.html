@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn the advantages of Bootstrap 5 - A demonstration website for students">
+    <title>DSB SHOP</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="images/logo.jpeg" alt=" DSB SHOP LOGO" width="40" height="40" class="rounded-circle me-2"> DSB
+                SHOP
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="product.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html"> Cart </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="login.html"> Login/sign in </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</head>
+
+<body>
+    <video class="video-bg" autoplay muted loop playinline preload="auto">
+        <source src="video/loginb.mp4" type="video/mp4">
+        YOUR BROWSER DOES NOT SUPPORT THE VIDEO TAG.
+    </video>
+    <div class="video-overlay"></div>
+    <main class="d-flex justify-content-center align-items-center"
+        style="min-height: calc(100vh - 220px); position: relative; z-index: 5;">
+        <div class="flip-card" id="flipCard">
+            <div class="flip-inner" id="flipInner">
+                <!-- Login Form -->
+                <div class="card card-front shadow">
+                    <div class="card-body">
+                        <h3 class="card-title text-center text-success fw-bold mb-3">
+                            <i class="bi bi-lock-fill me-2"></i>Login
+                        </h3>
+                        <form id="loginForm">
+                            <div class="mb-3">
+                                <label for="loginEmail" class="form-label">Email address</label>
+                                <input type="email" id="loginEmail" class="form-control form-control-lg"
+                                    placeholder="Email Address" required>
+                            </div>
+                            <div class="mb-3"><label for="loginPassword"
+                                    class="form-label visually-hidden">Password</label><input type="password"
+                                    id="loginPassword" class="form-control form-control-lg" placeholder="Password"
+                                    required></div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="form-check"><input class="form-check-input" type="checkbox"
+                                        id="remember"><label class="form-check-label" for="remember">Remember me</label>
+                                </div><a href="#" class="small text-success">Forgot?</a>
+                            </div>
+                            <button type="submit" class="btn btn-success btn-lg w-100 fw-bold mb-3">Login</button>
+                            <div class="text-center">Don't have an account? <a href="#" id="flipToSignup"
+                                    class="text-success fw-bold">Sign Up</a></div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Back (Signup) -->
+                <div class="card card-back shadow">
+                    <div class="card-body">
+                        <h3 class="card-title text-center text-success fw-bold mb-3"><i
+                                class="bi bi-person-plus-fill me-2"></i>Create Account</h3>
+                        <form id="signupForm">
+                            <div class="mb-3"><label for="fullName" class="form-label visually-hidden">Full
+                                    Name</label><input type="text" id="fullName" class="form-control form-control-lg"
+                                    placeholder="Full Name" required></div>
+                            <div class="mb-3"><label for="signupEmail"
+                                    class="form-label visually-hidden">Email</label><input type="email" id="signupEmail"
+                                    class="form-control form-control-lg" placeholder="Email Address" required></div>
+                            <div class="mb-3"><label for="signupPassword"
+                                    class="form-label visually-hidden">Password</label><input type="password"
+                                    id="signupPassword" class="form-control form-control-lg" placeholder="Password"
+                                    required></div>
+                            <div class="mb-3"><label for="confirmPassword"
+                                    class="form-label visually-hidden">Confirm</label><input type="password"
+                                    id="confirmPassword" class="form-control form-control-lg"
+                                    placeholder="Confirm Password" required></div>
+                            <div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="agree"
+                                    required><label class="form-check-label" for="agree">I agree to the Terms and
+                                    Conditions</label></div>
+                            <button type="submit" class="btn btn-success btn-lg w-100 fw-bold mb-3">Create
+                                Account</button>
+                            <div class="text-center">Already have an account? <a href="#" id="flipToLogin"
+                                    class="text-success fw-bold">Login</a></div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="bg-success text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <img src="images/logo.jpeg" alt=" DSB SHOP LOGO" width="40" height="40"
+                            class="rounded-circle me-2">
+                        DSB
+                        SHOP
+
+                    </h5>
+                    <p class="text-white-50">
+                        Your one-stop destination for all your shopping needs. Explore our wide range of
+                        products
+                        and
+                        enjoy
+                        seamless shopping experience with us.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                        <li><a href="product.html" class="text-white-50 text-decoration-none">Products</a>
+                        </li>
+                        <li><a href="about.html" class="text-white-50 text-decoration-none">About Us</a>
+                        </li>
+                        <li><a href="cart.html" class="text-white-50 text-decoration-none">Cart</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="https://getbootstrap.com/docs" class="text-white-50 text-decoration-none"
+                                target="_blank">Documentation</a>
+                        </li>
+                        <li><a href="https://icons.getbootstrap.com" class="text-white-50 text-decoration-none"
+                                target="_blank">Icons</a></li>
+                        <li><a href="https://themes.getbootstrap.com" class="text-white-50 text-decoration-none"
+                                target="_blank">Themes</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h6 class="fw-bold mb-3">Follow Us</h6>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="text-white-50"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 text-white-50">
+                        COPYRIGHT &copy; 2026 DSB SHOP. ALL RIGHTS RESERVED.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0 text-white-50">
+                        Built with <i class="bi bi-heart-fill text-danger"></i> by DSB SHOP
+                    </p>
+                </div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js"></script>
+    </footer>
+</body>
